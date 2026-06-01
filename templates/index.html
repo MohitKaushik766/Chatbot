@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Health Assistant & Symptom Checker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Global Emergency Banner -->
+    <div class="global-emergency-banner">
+        <i class="fas fa-ambulance pulse-icon"></i>
+        <span><strong>MEDICAL EMERGENCY?</strong> Do not use this app. Call <strong>112</strong> (National) or <strong>108</strong> (Ambulance) immediately.</span>
+    </div>
+
+    <!-- Overlay for mobile sidebar -->
+    <div id="mobile-overlay" class="mobile-overlay hidden"></div>
+
+    <div class="app-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="brand">
+                    <div class="brand-icon"><i class="fas fa-notes-medical"></i></div>
+                    <h2>Health AI</h2>
+                </div>
+                <button id="close-sidebar-btn" class="mobile-only-btn" aria-label="Close menu"><i class="fas fa-times"></i></button>
+            </div>
+            
+            <div class="sidebar-actions">
+                <button id="new-chat-btn" class="action-btn primary-action"><i class="fas fa-plus-circle"></i> New Assessment</button>
+                <button id="export-pdf-btn" class="action-btn"><i class="fas fa-file-export"></i> Export Report</button>
+                <button id="theme-toggle-btn" class="action-btn"><i class="fas fa-palette"></i> Theme Color</button>
+            </div>
+
+            <div class="history-section">
+                <h3><i class="fas fa-history"></i> Recent Assessments</h3>
+                <ul id="history-list" class="history-list" aria-live="polite"></ul>
+            </div>
+
+            <!-- Trust Badge Section -->
+            <div class="trust-badge">
+                <i class="fas fa-shield-alt trust-icon"></i>
+                <div class="trust-text">
+                    <strong>End-to-End Encrypted</strong>
+                    <small>Your data is private & secure</small>
+                </div>
+            </div>
+        </aside>
+
+        <main class="chat-container">
+            <header class="chat-header">
+                <div class="header-info">
+                    <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+                    <div>
+                        <h1>Clinical Symptom Checker</h1>
+                        <p class="subtitle">AI-Powered Preliminary Assessment</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <span class="status-indicator"><i class="fas fa-check-circle"></i> System Online</span>
+                </div>
+            </header>
+            
+            <div id="chat-box" class="chat-box" aria-live="polite">
+                <!-- Chat loads here -->
+            </div>
+
+            <div id="typing-indicator" class="typing-indicator hidden">
+                <div class="avatar bot-avatar"><i class="fas fa-robot"></i></div>
+                <div class="typing-bubbles">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <!-- Quick Suggestion Chips -->
+                <div class="suggestion-chips" id="suggestion-chips">
+                    <button class="chip"><i class="fas fa-thermometer-half"></i> I have a fever and cough...</button>
+                    <button class="chip"><i class="fas fa-head-side-virus"></i> Severe headache for 2 days...</button>
+                    <button class="chip"><i class="fas fa-procedures"></i> Stomach pain after eating...</button>
+                    <button class="chip"><i class="fas fa-dizzy"></i> Feeling dizzy and weak...</button>
+                </div>
+
+                <div class="input-area-wrapper">
+                    <div class="input-area">
+                        <button id="voice-btn" class="icon-btn" aria-label="Use voice input"><i class="fas fa-microphone"></i></button>
+                        <textarea id="user-input" placeholder="Describe your symptoms in detail (e.g., duration, severity)..." rows="1" aria-label="Message input"></textarea>
+                        <button id="send-btn" class="primary-btn" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+                
+                <div class="input-footer">
+                    <span><i class="fas fa-lock"></i> 256-bit secure connection</span>
+                    <span class="divider">•</span>
+                    <span>Health AI can make mistakes. Always verify with a professional.</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

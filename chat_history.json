@@ -1,0 +1,47 @@
+{
+    "a2541863-33f5-4121-9802-b7566f281f5c": {
+        "title": "Severe headache for 2 days...",
+        "messages": [
+            {
+                "user": "Severe headache for 2 days...",
+                "bot": "{\n  \"risk_level\": \"High Risk\",\n  \"conversational_response\": \"I understand you've been experiencing a severe headache for two days. This can be quite distressing and warrants medical attention. To help me understand better, could you please tell me more about it? For example:\\n*   Is the pain throbbing, dull, sharp, or like a pressure?\\n*   Where exactly is the headache located (e.g., one side, both sides, front, back)?\\n*   Are there any other symptoms accompanying the headache, such as nausea, vomiting, sensitivity to light or sound, vision changes, fever, stiff neck, weakness, or numbness?\\n*   Did the headache start suddenly or gradually?\\n*   Have you had similar headaches before?\\n*   Have you tried any pain relief, and did it help?\\n\\nIt's important to consult a qualified healthcare professional for a proper diagnosis and treatment plan, especially with a severe headache lasting this long.\",\n  \"emergency_warning\": null,\n  \"suggested_specialist\": \"General Physician\",\n  \"conditions\": [\n    {\n      \"name\": \"Migraine\",\n      \"confidence\": \"30%\",\n      \"symptoms_matched\": \"Severe headache for 2 days\",\n      \"recommendation\": \"Consult a General Physician for evaluation, as migraines often present with severe, throbbing pain and other symptoms like nausea or light sensitivity.\"\n    },\n    {\n      \"name\": \"Severe Tension Headache\",\n      \"confidence\": \"30%\",\n      \"symptoms_matched\": \"Severe headache for 2 days\",\n      \"recommendation\": \"Consult a General Physician for evaluation to rule out other causes and discuss management strategies.\"\n    },\n    {\n      \"name\": \"Other Headache Causes (e.g., Sinusitis, medication overuse, less common but serious conditions)\",\n      \"confidence\": \"40%\",\n      \"symptoms_matched\": \"Severe headache for 2 days\",\n      \"recommendation\": \"It is crucial to consult a General Physician to thoroughly investigate the cause of your severe headache and rule out any underlying serious conditions.\"\n    }\n  ]\n}",
+                "timestamp": "05:03 PM"
+            }
+        ]
+    },
+    "85571e5c-4ed7-4029-94a9-63baaedd05d6": {
+        "title": "I have a fever and cough...",
+        "messages": [
+            {
+                "user": "I have a fever and cough...",
+                "bot": "{\n  \"risk_level\": \"Moderate Risk\",\n  \"conversational_response\": \"I understand you're experiencing a fever and cough. These are very common symptoms that can be associated with a range of conditions, from common viral infections to more specific respiratory issues. To help me understand your situation better, could you please tell me:\\n\\n1. How long have you had these symptoms?\\n2. Do you know how high your fever is?\\n3. Is your cough dry or are you bringing up phlegm?\\n4. Are you experiencing any other symptoms like a sore throat, body aches, headache, or difficulty breathing?\",\n  \"emergency_warning\": null,\n  \"suggested_specialist\": \"General Physician\",\n  \"conditions\": [\n    {\n      \"name\": \"Common Cold\",\n      \"confidence\": \"70%\",\n      \"symptoms_matched\": \"fever, cough\",\n      \"recommendation\": \"Monitor symptoms and consult a doctor if they worsen or persist.\"\n    },\n    {\n      \"name\": \"Influenza (Flu)\",\n      \"confidence\": \"65%\",\n      \"symptoms_matched\": \"fever, cough\",\n      \"recommendation\": \"Consult a doctor for proper diagnosis and management, especially if you are in a high-risk group.\"\n    },\n    {\n      \"name\": \"Bronchitis\",\n      \"confidence\": \"50%\",\n      \"symptoms_matched\": \"fever, cough\",\n      \"recommendation\": \"Consult a doctor if cough is persistent or severe.\"\n    },\n    {\n      \"name\": \"COVID-19\",\n      \"confidence\": \"60%\",\n      \"symptoms_matched\": \"fever, cough\",\n      \"recommendation\": \"Consider getting tested and consult a doctor for guidance, especially if you have been exposed or have other symptoms.\"\n    }\n  ]\n}",
+                "timestamp": "05:13 PM"
+            }
+        ]
+    },
+    "23ff5b4c-9e88-4ba2-aca7-f4f1a619f009": {
+        "title": "Severe headache for 2 days...",
+        "messages": [
+            {
+                "user": "Severe headache for 2 days...",
+                "bot": "{\n  \"risk_level\": \"High Risk\",\n  \"conversational_response\": \"I understand you've been experiencing a severe headache for two days. This sounds very uncomfortable and warrants attention. Severe headaches, especially when lasting for an extended period, can be due to various reasons, some of which may require medical evaluation. To help me understand better, could you please tell me more about your headache? For example:\\n\\n*   Where exactly is the pain located (e.g., all over, one side, front, back)?\\n*   Can you describe the type of pain (e.g., throbbing, dull, sharp, constant, intermittent)?\\n*   Are you experiencing any other symptoms along with the headache, such as nausea, vomiting, sensitivity to light or sound, fever, stiff neck, vision changes, or weakness?\\n*   Is this a new type of headache for you, or do you get headaches often?\\n\\nIn the meantime, I strongly recommend consulting a qualified healthcare professional, such as a General Physician, to get a proper diagnosis and appropriate advice.\",\n  \"emergency_warning\": null,\n  \"suggested_specialist\": \"General Physician\",\n  \"conditions\": [\n    {\n      \"name\": \"Migraine\",\n      \"confidence\": \"60%\",\n      \"symptoms_matched\": \"Severe headache, lasting for 2 days\",\n      \"recommendation\": \"Consult a General Physician for diagnosis and management\"\n    },\n    {\n      \"name\": \"Tension Headache\",\n      \"confidence\": \"50%\",\n      \"symptoms_matched\": \"Severe headache, lasting for 2 days\",\n      \"recommendation\": \"Consult a General Physician for evaluation, especially if symptoms persist or worsen\"\n    },\n    {\n      \"name\": \"Other causes of severe headache (e.g., sinusitis, medication overuse headache, or less commonly, more serious conditions)\",\n      \"confidence\": \"70%\",\n      \"symptoms_matched\": \"Severe headache, lasting for 2 days\",\n      \"recommendation\": \"It is crucial to consult a General Physician to rule out any underlying serious conditions and receive an accurate diagnosis.\"\n    }\n  ]\n}",
+                "timestamp": "05:17 PM"
+            }
+        ]
+    },
+    "3e41aee6-34bc-4fb9-98ce-54ef1cb6f304": {
+        "title": "Symptom Analysis Request.\nMy s...",
+        "messages": [
+            {
+                "user": "Symptom Analysis Request.\nMy symptoms are:",
+                "bot": "{\n  \"risk_level\": \"Low Risk\",\n  \"conversational_response\": \"I understand you'd like a symptom analysis. To help me understand your situation better, could you please describe your symptoms in detail? Once you provide them, I can offer a more relevant analysis and guidance. Remember, I cannot provide a definitive diagnosis or prescribe treatment, and always recommend consulting a qualified healthcare professional.\",\n  \"emergency_warning\": null,\n  \"suggested_specialist\": \"General Physician\",\n  \"conditions\": []\n}",
+                "timestamp": "06:15 PM"
+            },
+            {
+                "user": "i am having asthma since 12 yrs now i am feeling difficulty to breathe",
+                "bot": "{\n  \"risk_level\": \"Emergency\",\n  \"conversational_response\": \"I understand you've had asthma for 12 years and are now experiencing difficulty breathing. This is a serious symptom for someone with asthma and requires immediate medical attention. Please use your rescue inhaler if you have one and follow your asthma action plan. It's crucial to seek professional medical help right away.\",\n  \"emergency_warning\": \"This situation indicates a potential medical emergency. Call 112 (National Emergency) or 108 (Ambulance) immediately.\",\n  \"suggested_specialist\": \"ER\",\n  \"conditions\": [\n    {\n      \"name\": \"Asthma Exacerbation / Acute Asthma Attack\",\n      \"confidence\": \"95%\",\n      \"symptoms_matched\": \"Difficulty to breathe, history of asthma\",\n      \"recommendation\": \"Seek immediate medical attention. Use rescue inhaler as per your doctor's instructions while waiting for help.\"\n    }\n  ]\n}",
+                "timestamp": "07:42 PM"
+            }
+        ]
+    }
+}
